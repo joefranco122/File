@@ -1,0 +1,6 @@
+{
+  "name": "DEBOOGER",
+  "description": "Clean, visual website inspector, design system explorer, live editor, and beginner-friendly audit studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "File Dock",
+  "description": "Upload large files directly to the workspace from mobile or desktop and download edited zip packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

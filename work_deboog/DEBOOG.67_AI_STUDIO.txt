@@ -1,0 +1,191 @@
+DEBOOGER2K — DEBOOG.67
+COMPLETE AI STUDIO UPGRADE — FAST BUILD / LOW USAGE / SMOKE TEST ONLY
+
+START NOW
+
+Use DEBOOG.66.html from this ZIP as the only working starting file. Use the included db.95.STUDIO(1)(1).zip as the exact visual reference for the Audit error layout. Do not use the old project as the starting file. Do not rebuild DEBOOGER from scratch.
+
+Read this entire TXT once. Give me a very short list of recommendations, then do all the work without stopping for approval. If I say "rec?", stop and wait for approval. If I send another request during work, add it to your task list. Finish your current task and then complete the new request. Never forget or abandon an earlier request.
+
+Work fast. Keep AI usage low. Do not spend time on repeated full-file scans, long explanations, repeated builds or deep testing. Use the existing code wherever it works. Do one quick clean-file check at the start and one at the end. Fix real problems in the original implementation. If a serious problem is found, stop the affected work, fix it and do a quick check. If blocked, report it and finish the other tasks. Do not pretend that blocked work is complete.
+
+IMPORTANT: Do quick smoke tests only after the edits. No strict regression testing, no deep test suite, no repeated full tests. This replaces every earlier instruction asking for strict regression testing. The testing engine INSIDE DEBOOGER must still be thorough and able to test uploaded projects in batches. The smoke-test limit applies to AI Studio's testing of this new DEBOOGER release, not to the features of the testing engine itself. A real Fix button must still meet its own proof and recheck rules below.
+
+FINAL DELIVERY: DEBOOG.67.zip must contain ONLY the finished DEBOOG.67.html. Put a real clickable download link in chat. Do not include the TXT, reference file, test reports or other files in the final release ZIP. Keep the original DEBOOG.66 unchanged. Do not publish or deploy anything.
+
+PERMANENT RULES
+
+- One clean implementation per feature. One shared source of results and one edit history. No duplicate functions, duplicate event handlers, fake actions, fake tests, hidden old code, dead code, patch layers or conflicting CSS overrides.
+- Preserve working functions, settings, shortcuts and existing project usage. Repair the cause, not the symptom. Do not remove code unless you know it is no longer used. Do not confuse bundled library code with duplicate DEBOOGER code.
+- Keep the final application as one standalone, offline-first HTML. Aim to remain under 5 MB. Keep needed fonts and libraries; explain if the new size must be larger.
+- Keep the current purple theme, embedded Inter font and premium light design. Redesign the Audit score, error display and organization of ALL drawers as described below. Do not redesign unrelated pages or replace working tools.
+- Use very simple English in the entire interface and all reports. No raw code names as feature names. No long descriptions. Put technical details behind a small expandable section.
+- Never claim an untested action works. Never invent features, results, scores, source locations or successful fixes. Explain real limits.
+- Keep original uploaded files safe, use isolated copies for tests and edits, and keep each project's data separate. Do not send private source, credentials or images outside the app without permission. Do not run unknown server code on the editor host. Never make real calls, emails, payments or destructive production changes during automatic tests.
+
+PHASE 1 — CLEAN BASELINE AND ONE SHARED ENGINE
+
+1. Read the existing upload, preview, edit, history, Audit, Design, Assets, Tests, storage, capture and export code. Find the current owner of each feature before editing. Check obvious syntax errors, undefined variables, duplicate code, conflicts, old version names and broken actions. Keep working code.
+2. Use one shared set of results for Audit, Design, Assets, Features, Compare, Tests, Mock Data and downloads. Keep the source path, project, page, section, feature, evidence, status and time for each result. Mark results out of date after edits and refresh only affected checks. Do not run several competing scanners for the same issue.
+3. Update all application version labels and file names to DEBOOG.67. Keep the existing upload and preview flow fast. Cancel old work when switching projects or reloading.
+
+PHASE 2 — MULTIPLE PROJECTS AND FRONTEND / BACKEND ANALYSIS
+
+1. Allow me to upload two, three or more separate projects without replacing the current one. Accept a file, folder or ZIP. One ZIP containing an application is one project, not one project per file. Keep all its files, including backend and assets.
+2. Add a compact project selector with real file name and project type. Let me switch projects, choose which ones to compare, choose a reference, and remove a project with confirmation. Keep each project's files, settings, edits, history, results and preview separate. Never mix same-named files from different projects.
+3. Detect frontend only, backend only, full-stack, database/SQL, configuration, assets and mixed projects. Explain when a type cannot be identified. Separate Frontend, Backend and Shared features. Shared means genuinely used by both sides, not duplicate entries.
+4. A project must be analyzable without opening in preview. A backend-only project should open Source Analysis, not a blank preview or fake screen. List real modules, services, API routes, database tables, permissions, background jobs, business rules and dependencies where the source supports them. Group by module or service rather than inventing pages.
+5. Read supported HTML, CSS, JS, TS, React, JSON, SQL and common backend source formats. For other languages, inspect only what the engine truly supports. Clearly explain unsupported formats, missing source or missing runtime. Static source checks are not live backend tests.
+6. Validate ZIP sizes and paths; reject unsafe paths, excessive expansion and invalid archives. Keep uploaded code isolated from DEBOOGER and other projects. Protect credentials and avoid unwanted network requests.
+
+PHASE 3 — FEATURES: FULL PAGE-BY-PAGE LIST
+
+1. Add Features under Tools. It must work with or without preview. Provide Copy and Download (TXT). Write a real, readable list as if an expert had inspected the whole application. Use one short sentence per action. Group by actual page, section, popup, toolbar, dropdown or backend module.
+2. Read the source AND inspect the rendered app where safe. Find visible controls, hidden controls, tabs, nested popups, menus, toolbars, keyboard shortcuts, automatic actions, settings, permission rules, business rules, integrations, and data dependencies. A hidden toolbar must be expanded in the inventory into EVERY individual action, not just listed as "Formatting toolbar."
+3. Example only (do not invent these features in a real project):
+   Email Page
+     Compose Window
+       - Write and send an email.
+       - Save a draft or discard it.
+       - Minimize and reopen the window.
+       - Show or hide CC and BCC.
+     Hidden Formatting Toolbar
+       - Choose a font.
+       - Change font size.
+       - Change text color.
+       - Make text bold, italic or underlined.
+       - Align text, create lists and insert links.
+       - Remove formatting.
+     AI Tools
+       - Generate a reply.
+     Attachments
+       - Add, insert and remove attachments.
+   Backend: Email Service
+       - Send through the configured provider.
+       - Check required fields.
+       - Save delivery results.
+4. Keep the frontend feature list separate from actual backend services. A Send button does not prove email delivery works. List exact business rule values if found. Keep test status separate from the clean feature description, but link each item to its source and test evidence in optional details.
+5. Identify visual-only actions, broken functions, incomplete features, missing required connections and undiscovered areas. Only say a feature is missing when evidence or a reference supports that conclusion. Do not invent features from labels or assumptions. Explain what could not be inspected. Optional AI explanations must use real evidence and require consent for outside requests; the core inventory must work offline.
+
+PHASE 4 — COMPARE: TWO, THREE OR MORE PROJECTS
+
+1. Add Compare under Tools. Choose any uploaded projects and an optional reference file. Compare even if some have no frontend, no backend or no working preview. Use a clear full-width comparison view for multiple projects with horizontal scrolling where needed.
+2. Compare page by page, section by section, popup by popup and individual toolbar action by action. Compare backend by module, service, API, database, authentication, permission and business rule. Separate Frontend, Backend and Shared, and compare their connections too.
+3. Match features by what they do, not just names, icons or code. Allow uncertain matches to be corrected. Do not merge functions with different behavior. Highlight exactly what one file has that another does not.
+4. Provide filters for All, Frontend, Backend, Shared, Missing, Unique, Different, Incomplete, Broken and Unverified. Use clear labels: Present, Missing, Incomplete, Visual Only, Different, Broken, Unverified, Not Applicable. Missing means the available source supports absence. Not Applicable means the feature does not belong to that project type. A backend-only file is not missing a frontend simply because it has no frontend. Presence is separate from whether it passed a test.
+5. Show frontend actions without a discovered backend connection and backend services without a discovered frontend connection. If the other side may be outside the uploaded files, say so. Do not claim a live service is absent or broken without proof.
+6. Provide a combined feature list without duplicates, a list of missing features compared with the reference, business rules differences, and asset/dependency differences. Show the real location of each feature where known. Copy and Download TXT for full and filtered comparisons. Do not automatically transfer code between projects.
+
+PHASE 5 — LOGIN AND DESIGN PREVIEW
+
+1. Detect login screens, authentication and protected routes. Analyze their source even if normal preview requires a password. Show Login under Tools when relevant.
+2. Offer Original, Hide Login, Restore Login, Edit Login and Export Demo. Original is the default and keeps normal authentication. Hide Login opens available frontend designs in a separate isolated demo of my own project, using local demo data or empty states. It is not a way to access a real protected account or database.
+3. Use a supported demo entry point, local demo adapter or isolated page rendering. Block live service calls by default in demo mode. Never create real session tokens, weaken permissions, bypass real authentication, or expose protected information. If the design cannot safely render without a backend, explain the reason and offer Source Analysis.
+4. Let me view and edit the original login screen, switch back and forth, and inspect available internal pages. Keep edits and original authentication safe.
+5. Export Demo creates a separate clearly labeled local frontend that opens without a password where possible. It must not contain real credentials, protected data or production service connections. Original and Edited exports retain real authentication. Never silently remove login from a production export.
+6. Include password reset, login methods, roles, access rules and authentication differences in Features and Compare where actually found.
+
+PHASE 6 — REACT, PREVIEW, DEPENDENCIES AND ASSETS
+
+1. Improve the current preview engine, not a new competing engine. Prefer real compiled output. Detect the right root, entry, React/ReactDOM versions (including 18 and 19), custom mount, routes, TS/JSX, aliases, package manager, lockfiles, nested projects, lazy imports, local modules, CSS, Tailwind, fonts and images. Resolve actual dependencies. Never use fake packages or hide missing imports. Do not claim partial Tailwind support is a full build. Use the existing real build option where supported.
+2. Give exact simple-English errors for missing files, package versions, build tools, unsupported server/native code or missing runtime. Some npm packages, frameworks and backend projects cannot run in a standalone browser. Offer useful source analysis instead of pretending they work.
+3. Fix first-load problems, preview right-edge cut-off, overlap with the drawer, reload and stale sessions. Wait for the actual render before calling a load successful. Keep normal pan/zoom, full preview width, desktop/mobile behavior and drawer resizing. Do not alter the uploaded page's intended layout to hide a viewer problem.
+4. Automatically inventory and test all supported uploaded assets. Include images (PNG, JPG, SVG, WebP, GIF and other supported types), fonts, icons, CSS, JS modules, JSON, media, manifests and other referenced files. Check existence, parsing or decoding, references, duplicate content, missing files and whether exports keep required assets. Track vendor files separately without silently ignoring them.
+5. Check relative, nested, absolute, base paths, CSS url(), imports, embedded assets and dynamic references where resolvable. Report blocked external assets, never assume a URL works. Do not call an asset safe to delete if its use is uncertain. Mark each asset Passed, Failed, Not Tested, Blocked or Not Applicable, with a reason and location.
+6. Preserve image upload and Design analysis. Show real pixel colors, dimensions and gradients where supported. Show fonts, sizes and weights with honest limits: SVG/source metadata can be exact; raster image font guesses are estimates. Include all design and asset results in the full TXT report.
+
+PHASE 7 — ALWAYS TEST MOCK DATA INDEPENDENCE
+
+1. Run this check automatically for every applicable upload, every discovered page and relevant backend module. Do not require me to click a special test first. If there is no mock data, say so. If uncertain or blocked, say why. Never silently skip this result.
+2. Find mock data, demo records, hardcoded samples, seed/test files and mock API responses. Trace affected pages and modules. Do not confuse real records, required configuration, schemas or valid defaults with mock data.
+3. Test the original working state, then on isolated copies test empty lists, missing optional values, no records, and removed mock files/imports or a safe empty provider where possible. Empty records and missing files are different tests. Never delete original source or real database records.
+4. Compare the same page, viewport and state after rendering settles. Check that the main layout, panels, headers, grid columns, labels, navigation, controls, dialogs and valid empty states still appear. Record-specific actions may correctly be disabled or hidden with no records. Do not require dummy rows. Do not mistake a normal empty state for a broken page. If the baseline cannot open, mark the test blocked or untested, not failed.
+5. Always give one clear result for each page or module: Independent, Dependent, Partly Dependent, Not Applicable or Not Verified. State exactly which section fails and why. Example: "Leads — Dependent. Removing sample leads hides the grid headers and company panel. The search still works."
+6. Always tell me whether it is possible to make a dependent page independent and how. If a repair is safe and proven, offer Fix using the shared Fix rules below. Otherwise explain what a developer must change, without a Fix button. Separate the page layout and controls from mock records; use empty defaults or real data providers and real empty/loading/error states. Preserve business rules and real backend connections. Do not add fake records or remove required controls to make the test pass.
+7. Show the before/after source change for repairs. Keep original bytes safe and make the edit undoable. Check the normal and empty states, removed mock data and export where applicable. If architecture or missing services prevent a safe repair, explain it. Do not promise every project can be repaired automatically.
+
+PHASE 8 — COMPLETE AUTOMATIC FUNCTION TESTING INSIDE DEBOOGER
+
+1. Replace permanent page/control scan caps with a queue that processes all discovered supported pages and actions in small batches. Include fields, links, forms, menus, nested toolbars, tabs and safe hidden states. Show progress, pause/cancel/resume and remaining work. Use resource limits to protect the browser, not to silently skip functions. Avoid repeating the same tests.
+2. Test real expected results, not just a button click or any DOM change. Check navigation, open/close, validation, filtering, search, sorting, state, keyboard actions, empty states, exports and errors where safe. Restore state between tests. Discover hidden actions and test them individually. Retry safe temporary failures within a small limit after rendering settles.
+3. Never automatically perform destructive actions, real messages, calls, payments, production writes or authentication. Use safe isolated fixtures and local adapters. Say when a test is simulated. Live backend tests need an authorized isolated runtime and real dependencies. Backend-only projects still get supported syntax, imports, endpoint, schema and configuration checks, even without preview.
+4. Use Passed, Failed, Not Tested, Blocked and Not Applicable. Give the reason for every incomplete test. Show discovered, attempted, completed, passed, failed, blocked and untested counts. State the exact coverage denominator and separate source checks from live function tests. Never award 100% when tests were skipped. Keep untested items out of confirmed errors.
+5. Keep usage low through incremental checks, caching by project revision, bounded batches and cancellation. Do not run outside AI calls for every control. Do not confuse AI Studio's short release smoke tests with this comprehensive engine for uploaded projects.
+
+PHASE 9 — REDESIGN AUDIT SCORE, ERROR LAYOUT AND ACCURACY
+
+A. NEW AUDIT SCORE VISUALS
+
+- Completely redesign the score area, not just its color. Make it premium, compact, calm and easy to read. Use one main score with a refined indicator, clear label, and a compact view of actual issue counts and test coverage. Use subtle color only where meaningful. Avoid large cards, excessive circles, pills, heavy gradients or repeated scores. Keep enough room for error rows.
+- Clearly separate the assessed quality score from test coverage. Show verified results, remaining tests and blocked checks. Show the number of confirmed errors and warnings. Explain the score calculation in a small Details dropdown. Use a consistent calculation from real results; do not invent weights or values that imply certainty. When evidence is insufficient, show "Not enough tests" or "Partial score" rather than a perfect score. Never award 100% because a category has no completed tests.
+- Do not hide real problems behind a high score. A repair changes the score only after the recheck proves the issue is fixed. Do not count the same problem twice. Use the same result set in all drawers and exports.
+
+B. EXACT DB.95 STUDIO ERROR VISUALS
+
+- Inspect the actual reference ZIP, especially src/components/AuditPanel.tsx, src/engine/types.ts, src/engine/domEngine.ts and src/index.css. Copy the exact Audit error presentation, not old faulty repair code. Keep the modern working engine. Match the DB.95 rows, spacing, text, weights, dividers, red error icons, amber warning icons, expandable chevrons, colors, borders, and Show/Fix styling. Use the original compact white rows and pale expanded background. Adapt the width only where necessary to avoid clipping.
+- Keep only Confirmed Errors and Warnings to Review as the main visible groups. Hide empty groups and zero badges. Use the reference All / Errors / Warnings filters and a compact page filter. Put issue types (code, runtime, visual, asset, function, mock data), secondary details, logs and untested/blocked checks in optional filters, Details or the correct tool. Remove unnecessary category cards, repeated headings and clutter. Do not remove real findings or lose their report data.
+- Each error row shows a short plain-English title, the actual page and section, and a count only when useful. For backend issues show the actual module and function/service instead. If a location is not known, say so. Never invent a page or line number.
+- Clicking the row opens a dropdown with the exact four DB.95 explanation boxes:
+    What happened? — short and clear.
+    Where is it? — actual page, section/popup/toolbar, element and file if known.
+    Why does it matter? — what the user cannot do or what goes wrong.
+    How can I fix it? — a real repair or clear next step.
+  Match the reference compact white bordered boxes, two columns when they fit and one column on narrow drawers. No cut-off text, overlapping actions or oversized blocks. Use the reference Read More (Technical evidence) toggle for actual source paths, line numbers when known, selectors and logs. Show / Return only when a real visual or source location can be opened and restored.
+- Keep the AI repair box at the bottom with one-word Copy and Download buttons. Copy is the SHORT repair brief. Download is the FULL TXT report, not the same text. See Phase 12.
+- Compare the new error layout with the real DB.95 reference source; do one quick visual check if available. Do not claim exact rendered matching if the reference cannot run. The NEW score visuals are a separate redesign, not a reason to change the reference error layout.
+
+C. ACCURATE ERRORS IN EVERY DRAWER
+
+- Confirm real errors using evidence. Separate confirmed problems, warnings, suggestions, blocked checks, not tested and preview limitations. Group repeated instances of the same cause, not unrelated problems. A missing image must not count as two separate errors just because both runtime and asset scans found it.
+- Use the uploaded page's own real viewport and intended responsive layout, not DEBOOGER's outer window. Wait for resize, fonts and rendering to settle, and repeat the relevant check. Do NOT report errors caused by moving or resizing the drawer, a narrow panel, intentional text ellipsis, wrapping, scrollable grids, temporary clipping, responsive button sizes, expected hidden elements, zoom or normal responsive behavior. Do not suppress genuine persistent inaccessible text or broken controls. Record the actual viewport and cause.
+- A design preference is not an error. A missing comparison feature is not automatically a bug. A blocked service or a skipped test is not a failure. Use the same simple-English error format and accuracy rules in Audit, Design, Edit, Assets, Features, Compare, Tests, Mock Data and source-only views. Show page and section in every issue dropdown, or module/service if there is no visual page.
+
+PHASE 10 — REAL FIX BUTTONS IN ALL DRAWERS
+
+1. Use ONE shared repair engine and one rule for showing Fix. Show the green DB.95-style Fix button anywhere a real problem is proven safe and immediately fixable. If no safe verified fix exists, show NO Fix button, not even a disabled or decorative button. Explain the manual next step. Never use a confidence number alone as proof.
+2. Before offering Fix, identify the actual cause, exact source change, target and repeatable check. Apply the proposed repair on an isolated copy of the current revision first. Verify that the original problem goes away, the relevant behavior still works and no unrelated change is made. Only then show Fix. Cache the proof for that exact revision; remove it when affected code changes. Use focused checks rather than large repeated test suites.
+3. Possible examples: a wrong local asset path with one proven intended target, a clear broken reference, or an unambiguous syntax fix. Examples are not automatic permission. If the intended change is unclear, an external service is missing, a real test cannot be done or the fix requires a developer decision, no Fix button. Never remove features, hide warnings, invent data, bypass login or weaken security to make an issue disappear.
+4. Clicking Fix applies only the already-tested change to the current project copy as one undoable edit. Preserve the exact before/after change, check the revision, prevent double clicks and keep the original file safe.
+5. After applying, reload or recompile only what is needed, repeat the actual failing check, and confirm the saved change and relevant behavior. Verify export where needed. Display Fixed only if proof is successful. Tell me in simple English exactly what changed and how you know it worked. Store this in the full report.
+6. If it fails, causes a new problem or cannot be confirmed, automatically undo the repair, leave the issue visible, remove the Fix button until a new safe repair is proven, and tell me what happened. Never claim a universal 100% guarantee; only offer a button when the exact repair is proven within the supported test scope.
+7. Do not add a blind Fix All. If an existing batch fix is kept, all individual fixes and their combined effect must be proven safe first. Every fix uses the same history as other manual edits. Keep project isolation.
+
+PHASE 11 — ALL MANUAL EDITS, CTRL+Z AND DRAWER ORGANIZATION
+
+1. Preserve the working text/style history. Use one history for all supported manual edits: text (Enter, blur, cancel), font family/size/weight, color/background, spacing/padding/margin, border, corner, shadow, alignment, hide/show, move, drag, resize, add, delete, duplicate, copy/paste, reorder, multi-select, group edits, global Design changes, shared components, cross-page changes and verified Fix actions. Save the actual before/after source or state. One drag or resize gesture is one history entry, not one per pixel.
+2. Ctrl+Z must undo all supported saved manual edits. Ctrl+Y and Ctrl+Shift+Z redo. Keep platform equivalents and existing controls. Do not hijack normal input undo or perform two actions on one keypress. Keep history separate per project. Group edits undo together; new edits clear redo. Undo must restore preview and saved source, including after switching pages/projects. Export must reflect the current history state. Mark temporary preview-only React changes clearly, never claim permanent source changes without proof.
+3. Keep capture, storage, save/reload/recovery, original and edited exports, source inspection and existing project history. Preserve required export assets and original bytes. Do not silently crop full-page captures or claim persistence when storage is unavailable.
+4. Organize EVERY drawer, not just Audit. Use consistent headers, section titles, spacing, aligned controls and readable text (aim for at least 13px). Use compact expandable groups for long details, clean rows for values, and one clear purpose per section. Keep relevant controls near their content. Avoid excessive padding, empty gaps, cramped text, repeated labels and unnecessary sections. Keep important actions visible with long names or narrow widths.
+5. Design drawer: show actual colors, fonts, weights, sizes, spacing, borders, corners, shadows, gradients and measurements, with global editing and source-backed editing preserved. Organize into clear sections. Separate real source/computed values from image estimates. Use consistent Show/Return where real locations exist.
+6. Features, Compare, Assets, Tests, Edit, Mock Data, Login and source analysis: organize content logically and use simple-English labels. Keep Features, Compare, Assets and Login under Tools rather than adding many main tabs. Preserve the existing topbar, drawer resize and access to working tools. Use a full-width view for large comparisons.
+7. Use real button shapes where they help identify primary actions, confirmations, important controls or input actions. Use unboxed icons, text actions or simple tabs for secondary actions where appropriate. Do not remove all button shapes and do not use them excessively. Avoid excessive pills, badges, large cards and heavy borders. Keep the interface premium and consistent.
+8. Preserve the thin 4px scrollbars that appear only when hovering directly on the vertical or horizontal scrollbar track for 500ms, not anywhere in a panel. Keep preview and drawer separate and prevent overlap or horizontal cut-off. Keep mobile controls accessible and avoid unwanted preview layout changes.
+
+PHASE 12 — FULL REPORTS AND FAST FINAL CHECK
+
+A. TXT REPORTS
+
+- Audit Copy = short AI repair instructions only. Audit Download = a separate complete TXT report. Do not make them identical. Use the one-word labels Copy and Download.
+- The full report includes actual project name/type, source file list, date/version, scope, page and module inventory, all frontend/backend/shared features, code/runtime/visual/function issues, all Design values and image-analysis limits, every asset/dependency result, all function tests and coverage, exact reasons for blocked/untested items, mock-data independence for each page and repair feasibility, login/demo limits, security and frontend/backend connections, comparisons when selected, and all fix attempts, changes, proof, failures and rollbacks. Include score method and coverage separately. Include warnings and lower-priority details that are not shown in main Audit.
+- Provide separate simple-English Features and Compare TXT exports and Copy, including missing/unique feature reports, combined inventory, rules and dependencies. If a run is incomplete, label the report Partial and show what remains. Use the same underlying results across all reports.
+
+B. QUICK SMOKE TEST ONLY — LOW USAGE
+
+After all edits, do a short practical smoke test of the actual final HTML. Use small fixtures, reuse available results, and do not run a strict or full regression suite. Check the main changed paths once. Fix actual failures and recheck only the affected path. If a check cannot run, state the reason; do not fake a pass. Suggested compact smoke checks:
+- Open the file, check basic syntax, version, size, and no obvious application errors. Quick clean-file scan for duplicate application implementations, conflicting CSS, stale versions and undefined names.
+- Load one simple HTML and one small React/TSX project; test a nested asset, a broken reference and an image/font check. Check preview width and drawer resize once.
+- Load a backend-only fixture and compare two and three projects. Check frontend/backend separation, hidden toolbar action list and a known missing feature.
+- Check one independent mock-data page and one dependent page. Verify that the report identifies the affected section. Check that a normal empty state and intentional responsive resize are not reported as errors.
+- Check original login vs isolated demo where supported. Ensure no live access or changed production authentication.
+- Check Audit score/coverage, DB.95 error dropdown, actual page/section, clean drawer spacing and the Copy/Download distinction. Try one proven Fix and one unfixable issue with no Fix button. Verify focused post-fix recheck and rollback behavior where feasible.
+- Check Ctrl+Z and redo with a small representative mix of text, style and structural edits (such as drag, resize, add, delete, reorder or grouped changes). Confirm saved source/export on a sample. Do not claim all edit variants passed from these samples.
+- Open the full TXT report, Features and Compare exports. Check that real design, assets, tests and mock-data results are included. Check basic mobile navigation and a normal export where possible.
+- Do not run live AI, GitHub, real backend or external build tests without authorized access. Mark such checks Not Tested or Blocked. No fake API responses or success claims.
+
+C. FINAL DELIVERY
+
+Create DEBOOG.67.zip with ONLY DEBOOG.67.html inside. Check ZIP integrity and the exact filename. Give a clickable download link. Keep chat brief: completed work, smoke checks actually performed, remaining issues, blocked/untested features and any decisions you made without my instructions. If a separate test summary is needed, provide it outside the ZIP. Never say a full regression passed, because it was not requested. Keep original files unchanged.
+
+FINAL REMINDER
+
+Most requested features are possible in a browser-based application, but not every language, backend, protected page, asset type or external service can be run or understood without the right tools and permissions. Implement the real supported features. Explain limitations simply. Do not substitute fake functions, fake fixes or fake results. Work quickly, keep usage low, and finish all tasks before delivering the new ZIP.
